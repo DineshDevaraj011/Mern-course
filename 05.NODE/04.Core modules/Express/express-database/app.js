@@ -3,7 +3,7 @@ const dotenv=require("dotenv");
 const mongoose=require("mongoose");
 const cors=require("cors");
 dotenv.config();
-const USerroutes=require("./routes/UserRouter.js")
+const Userroutes=require("./routes/UserRouter.js")
 
 
 const PORT=process.env.PORT;
